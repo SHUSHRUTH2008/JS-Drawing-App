@@ -78,8 +78,10 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-04 220424.png>)
-![alt text](<../Screenshot 2026-12-04 220621.png>)
+
+![alt text](<Screenshot 2026-12-04 220424.png>)
+
+![alt text](<Screenshot 2026-12-04 220621.png>)
 
 
 ## RESULT
